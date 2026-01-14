@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Times | News & Careers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="newspaper-header">
+        <div class="header-top">
+            <p>ESTABLISHED 1895</p>
+            <h1>THE DAILY TIMES</h1>
+            <p>VOL. CLXII ... No. 542</p>
+        </div>
+        <div class="date-bar">
+            <span>WEDNESDAY, JANUARY 14, 2026</span>
+            <span>LATEST EDITION</span>
+        </div>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">World</a></li>
+                <li><a href="#">Business</a></li>
+                <li><a href="#">Sports</a></li>
+                <li><a href="#">Tech</a></li>
+                <li><a href="#">Culture</a></li>
+                <li><a href="#join-us" class="join-btn">Join the Team</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="homepage-content">
+        <section class="top-stories">
+            <article class="main-article">
+                <h2>Global Markets Reach Record Highs</h2>
+                <p class="author">By A. Journalist | Business Section</p>
+                <p>Today, markets across the globe saw an unprecedented rise as tech stocks soared. Analysts suggest that the recent breakthrough in green energy technology has fueled investor confidence...</p>
+            </article>
+            
+            <aside class="side-news">
+                <div class="news-item">
+                    <h3>Olympic Qualifiers Begin</h3>
+                    <p>Sports: Athletes from 40 countries arrive for the opening trials.</p>
+                </div>
+                <hr>
+                <div class="news-item">
+                    <h3>New Space Mission Announced</h3>
+                    <p>Tech: Mars exploration enters a new phase with private partnerships.</p>
+                </div>
+            </aside>
+        </section>
+
+        <section id="join-us" class="form-section">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>FREELANCE HIRING PORTAL</h2>
+                    <p>We are looking for Photographers and Sources for breaking news.</p>
+                </div>
+
+                <form action="#">
+                    <div class="input-row">
+                        <div class="form-group">
+                            <label for="fname">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fname" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" placeholder="email@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="role">Applying As <span class="required">*</span></label>
+                        <select id="role" required>
+                            <option value="">-- Choose Category --</option>
+                            <option value="photo">Freelance Photographer</option>
+                            <option value="source">News Source / Informant</option>
+                            <option value="writer">Guest Columnist</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="headline">Subject/Headline <span class="required">*</span></label>
+                        <input type="text" id="headline" placeholder="Brief subject of your news" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="msg">Full Description/Evidence <span class="required">*</span></label>
+                        <textarea id="msg" placeholder="Tell us the story here..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="file">Upload Images <span class="required">*</span></label>
+                        <input type="file" id="file" accept="image/*" multiple required>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="agree" required>
+                        <label for="agree">I confirm this info is true and I own the rights to the photos. <span class="required">*</span></label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit to Editors</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 THE DAILY TIMES NEWSPAPER CO.</p>
+    </footer>
+
+</body>
+</html>
